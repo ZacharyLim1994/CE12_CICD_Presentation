@@ -38,5 +38,4 @@ terraform.rc
 
 # Ignore .pem files
 *.pem
-*.pem.*
 *:Zone.Identifier
